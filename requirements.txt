@@ -1,0 +1,10 @@
+requests>=2.31
+websockets>=12
+ib_insync>=0.9.86
+pyarrow>=15
+pandas>=2.1
+python-dotenv>=1.0
+# Only for schwab_login --auto-callback (local HTTPS callback server)
+cryptography>=42
+# Time zone data for zoneinfo on Windows
+tzdata>=2024.1; sys_platform == "win32"

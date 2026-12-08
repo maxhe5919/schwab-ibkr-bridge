@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schwab-ibkr-bridge"
+version = "0.1.0"
+description = "Race-safe Schwab and IBKR order execution plus an IBKR Level II data pipeline."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "websockets>=12",
+    "ib_insync>=0.9.86",
+    "pyarrow>=15",
+    "python-dotenv>=1.0",
+    "tzdata>=2024.1; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+login = ["cryptography>=42"]
+dev = ["pandas>=2.1"]
+
+[tool.setuptools.packages.find]
+include = ["trade_engine*"]

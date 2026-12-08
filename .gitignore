@@ -1,0 +1,24 @@
+# Secrets and local config
+.env
+global_config.json
+
+# Runtime state: tokens, order counters, SQLite, recordings
+state/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Editors
+.idea/
+.vscode/

@@ -1,0 +1,40 @@
+{
+  "_note": "Copy to global_config.json. Every key is optional; defaults live in trade_engine/config.py. Keys starting with _ are comments.",
+  "symbols": ["AAPL", "MSFT"],
+  "sqlite_path": "state/trade_engine.sqlite3",
+  "session": {
+    "timezone": "America/New_York",
+    "start_time": "09:30",
+    "end_time": "16:00",
+    "stream_silence_seconds": 5
+  },
+  "ibkr": {
+    "_port": "4002 Gateway paper, 4001 Gateway live, 7497 TWS paper, 7496 TWS live",
+    "host": "127.0.0.1",
+    "port": 4002,
+    "client_id_data": 22,
+    "client_id_execution": 11,
+    "depth_rows": 20,
+    "smart_depth": true,
+    "subscribe_trades": true,
+    "subscribe_bidask": true,
+    "store_book_snapshots": false,
+    "backfill_after_gap_seconds": 120
+  },
+  "l2_metrics": {
+    "levels": 5,
+    "half_life_distance": 2,
+    "tick_size": 0.01
+  },
+  "recorder": {
+    "base_dir": "state/recordings",
+    "rth_only": true
+  },
+  "schwab": {
+    "token_store_path": "state/schwab_tokens.json",
+    "counter_path": "state/schwab_order_counter.json",
+    "opening_threshold": 3900,
+    "hard_threshold": 3950,
+    "order_rate_per_minute": 120
+  }
+}
